@@ -1,60 +1,92 @@
-<h1 align="center">Sandeep Harijan</h1><p align="center">
-  <strong>Full-Stack Developer · AI/ML Enthusiast</strong><br />
-  Building useful software with clean engineering and practical AI.
-</p><p align="center">
-  <a href="https://github.com/gtmsandy">GitHub</a>
-  &nbsp;·&nbsp;
-  <a href="https://www.linkedin.com/in/sandeep-harijan-00a09a2a5">LinkedIn</a>
-  &nbsp;·&nbsp;
-  Nepal
-</p>Profile
-I'm a software developer interested in building reliable, user-focused applications. My projects span full-stack platforms, backend development, AI-powered tools, and offline-first applications.
+<div align="center">Sandeep Harijan
+Full-Stack Developer · AI/ML Enthusiast · Software Engineer
+Building practical software products across web engineering, intelligent applications, and real-time systems.
 
-I enjoy turning real-world problems into practical products — from planning the system and developing its core features to refining the user experience.
+GitHub  ·  LinkedIn  ·  Kapilvastu, Nepal
+</div>About Me
+I’m a developer interested in building reliable, user-focused applications and solving practical problems through software. My work includes full-stack platforms, AI-powered applications, real-time systems, and products designed to work in low-connectivity environments.
 
-Currently interested in: full-stack engineering · backend systems · applied AI · NLP and RAG · offline-first software
-Featured Work
-SafeReach
-Emergency response for low-connectivity environments
+I enjoy working across the development process — understanding a problem, designing the application, building its core functionality, and improving the experience for its users.
 
-An offline-first PWA for emergency assistance and road-accident response, featuring triage, facility discovery, Silent SOS, crash detection, and multilingual support.
+Areas of interest: Full-stack development · Backend engineering · Applied AI · Retrieval-Augmented Generation · Real-time applications · Offline-first systems
+Tech Stack
+Languages
+Python TypeScript JavaScript
 
-React Vite PWA FastAPI PostgreSQL PostGIS
+Frontend
+React Next.js Vite Tailwind CSS
+
+Backend & APIs
+FastAPI Node.js Bun Express Socket.IO
+
+Databases & Storage
+PostgreSQL PostGIS SQLite Supabase Neon ChromaDB
+
+AI & LLM Applications
+LangChain Hugging Face Groq Whisper RAG
+
+Tools & Platforms
+Git GitHub Docker Vercel Render
+Featured Projects
+AapdaSetu
+Real-time drone simulation backend and control panel
+
+A backend service that connects a drone simulator to browser-based clients. It streams telemetry to subscribers, exposes simulator-control APIs, and manages per-drone video streams.
+- Real-time telemetry distribution with Socket.IO.
+- Simulator control API and browser dashboard.
+- Per-drone video stream management through MediaMTX.
+Node.js TypeScript Express Socket.IO MediaMTX
+HowzTheBid
+Live cricket player auction platform
+
+A production-oriented auction application built around server-managed bidding and real-time updates.
+- Live auction connections using WebSockets.
+- Server-side bid validation and auction state management.
+- PostgreSQL-backed event history and persistence.
+Bun TypeScript Next.js WebSockets PostgreSQL Drizzle ORM
+Placement Assistant
+Campus placement management platform
+
+A full-stack application that centralizes student placement profiles, job drives, eligibility checks, applications, recruitment stages, and protected documents.
+- Separate student and administrator workflows.
+- Configurable eligibility evaluation.
+- Recruitment-stage and application tracking.
+- Role-based access and protected document handling.
+Python FastAPI React Vite PostgreSQL Tailwind CSS
+
+Live Application
+More Projects
 Saathi — Elderly Companion
-An accessible, offline-first companion for older adults
-
-A tablet-friendly application combining cognitive games, daily reminders, and Hindi/English voice interaction, with caregiver synchronisation.
+An offline-first companion for older adults, combining cognitive games, daily reminders, and Hindi/English voice interaction with caregiver synchronisation.
 
 Node.js Groq Whisper PWA SQLite
+SafeReach
+An offline-first emergency response PWA with triage, facility discovery, Silent SOS, crash detection, and multilingual support across BIMSTEC countries.
+
+React Vite FastAPI PostgreSQL PostGIS
 MarketMitra
-NEPSE research and portfolio analytics
+A NEPSE research and portfolio analytics application for market exploration, watchlists, portfolio tracking, and technical indicators. Uses historical and synthetic data rather than claiming a live market feed.
 
-A web application for watchlists, portfolio management, and technical analysis using historical and synthetic market data.
+React TypeScript FastAPI SQLAlchemy PostgreSQL
 
-React TypeScript Vite FastAPI SQLAlchemy PostgreSQL
+Live Demonstration
+Chat With Documents
+A document-question-answering application using RAG, semantic retrieval, conversation history, and source citations across uploaded files and web content.
 
-Live deployment
-HowzTheBid
-Real-time cricket player auction platform
+Python Streamlit LangChain Hugging Face ChromaDB
+StartupConnect
+A platform connecting startup founders and investors through idea sharing, profiles, messaging, and collaboration features.
 
-A platform centred on live player bidding and tournament management.
-
-TypeScript
-More Projects
-- Placement Assistant — Full-stack campus placement platform with role-based access, eligibility checks, recruitment workflows, and document management.
-- Chat With Documents — RAG application for querying documents and URLs with semantic retrieval, conversational follow-ups, and source citations.
-- StartupConnect — Platform connecting startup founders and investors through profiles, idea sharing, collaboration, and messaging.
-Technologies
-Area	Technologies
-Languages	Python · TypeScript · JavaScript
-Frontend	React · Vite · Tailwind CSS
-Backend	Node.js · FastAPI
-Databases	PostgreSQL · PostGIS · SQLite · ChromaDB · Supabase
-AI / Retrieval	LangChain · Hugging Face · Groq · Whisper
-Tools & Platforms	Git · GitHub · Vercel · Render
+React TypeScript Tailwind CSS Supabase Framer Motion
+What I Like Building
+- Full-stack applications with clear frontend/backend boundaries.
+- Backend services, APIs, and real-time communication systems.
+- AI applications grounded in user-provided data.
+- Offline-first experiences for unreliable network conditions.
+- Practical tools that turn complex workflows into simpler user experiences.
 Connect
-- GitHub: github.com/gtmsandy
-- LinkedIn: linkedin.com/in/sandeep-harijan-00a09a2a5
-<p align="center">
-  <sub>Learning continuously. Building thoughtfully. Shipping useful software.</sub>
-</p>
+I’m open to connecting with developers and builders, discussing software engineering and AI, and collaborating on useful products.
+- GitHub: @gtmsandy
+- LinkedIn: Sandeep Harijan
+<div align="center">Building thoughtfully. Learning continuously. Shipping useful software.
+</div>
